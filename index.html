@@ -230,11 +230,9 @@
     border: 1px solid var(--line-strong);
     padding: 6px 12px;
   }
+  /* Niño Mundial Z se mantiene como proyecto destacado; el resto conserva el mismo tamaño. */
   .card:nth-child(1){ grid-column: span 6; }
-  .card:nth-child(2){ grid-column: span 2; }
-  .card:nth-child(3){ grid-column: span 2; }
-  .card:nth-child(4){ grid-column: span 4; }
-  .card:nth-child(5){ grid-column: span 4; }
+  .card:nth-child(n+2){ grid-column: span 2; }
 
   .thumb{
     aspect-ratio: 16/10;
@@ -573,7 +571,17 @@
         </button>
 
 
-        <button type="button" class="card t1" onclick="openModal(1)" aria-label="Ver detalle del proyecto Diorama Habitación">
+        <button type="button" class="card t6" onclick="openModal(1)" aria-label="Ver detalle del proyecto Aula abandonada">
+          <div class="thumb" style="background-image:url('Images/Aula/Render.png'); background-size:cover; background-position:center;">
+            <div class="view-btn">Ver proyecto</div>
+          </div>
+          <div class="card-body">
+            <h3>Aula abandonada</h3>
+            <div class="meta"><span>Blender</span><span class="div"></span><span>Escenario 3D</span></div>
+          </div>
+        </button>
+
+        <button type="button" class="card t1" onclick="openModal(2)" aria-label="Ver detalle del proyecto Diorama Habitación">
           <div class="thumb" style="background-image:url('Images/Diorama_Habitacion/Diorama_Habitacion_Render.png'); background-size:cover; background-position:center;">
             <div class="view-btn">Ver proyecto</div>
           </div>
@@ -583,7 +591,7 @@
           </div>
         </button>
 
-        <button type="button" class="card t2" onclick="openModal(2)" aria-label="Ver detalle del proyecto Escenario 3D con inspiración japonesa">
+        <button type="button" class="card t2" onclick="openModal(3)" aria-label="Ver detalle del proyecto Escenario 3D con inspiración japonesa">
           <div class="thumb" style="background-image:url('Images/Escenario_Japon/Escenario_Japon_Miniatura.png'); background-size:cover; background-position:center;">
             <div class="view-btn">Ver proyecto</div>
           </div>
@@ -593,7 +601,7 @@
           </div>
         </button>
 
-        <button type="button" class="card t3" onclick="openModal(3)" aria-label="Ver detalle del proyecto Escena Left 4 Dead 2">
+        <button type="button" class="card t3" onclick="openModal(4)" aria-label="Ver detalle del proyecto Escena Left 4 Dead 2">
           <div class="thumb" style="background-image:url('Images/Escenario_Left/Referencia_Left_2.png'); background-size:cover; background-position:center;">
             <div class="view-btn">Ver proyecto</div>
           </div>
@@ -603,7 +611,7 @@
           </div>
         </button>
 
-        <button type="button" class="card t4" onclick="openModal(4)" aria-label="Ver detalle del proyecto Estatua Gato">
+        <button type="button" class="card t4" onclick="openModal(5)" aria-label="Ver detalle del proyecto Estatua Gato">
           <div class="thumb" style="background-image:url('Images/Gato/Gato_Render.png'); background-size:cover; background-position:center;">
             <div class="view-btn">Ver proyecto</div>
           </div>
@@ -714,6 +722,17 @@
       youtube: "https://youtu.be/ylT5yHrQJKw",
       caseStudy: "nino-mundial-z.html",
       pdfDocument: "Documentos/Escena_Zombie/Nino_Mundial_Z_Documentacion.pdf"
+    },
+    {
+      title: "Aula abandonada",
+      tags: ["Blender", "Escenario 3D", "Ambientación"],
+      images: [
+        "Images/Aula/Blockout.png",
+        "Images/Aula/Wireframe.png",
+        "Images/Aula/Render.png",
+        "Images/Aula/Render2.png"
+      ],
+      description: "Escenario 3D de un aula abandonada desarrollado en Blender. El trabajo se centró en la distribución del mobiliario, el modelado de elementos y la ambientación del espacio mediante materiales e iluminación."
     },
     {
       title: "Diorama Habitación",
